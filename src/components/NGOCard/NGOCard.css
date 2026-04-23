@@ -1,0 +1,37 @@
+.ngo-card {
+  background: #fff;
+  padding: 15px;
+  width: 240px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.ngo-card:hover {
+  transform: translateY(-5px);
+}
+
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.inactive {
+  color: red;
+  font-weight: bold;
+}
+
+.contact-btn {
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  background: #28a745;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}

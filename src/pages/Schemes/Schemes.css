@@ -1,0 +1,19 @@
+.scheme-page {
+  padding: 20px;
+}
+
+.search {
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.dropdown {
+  padding: 10px;
+}
+
+.scheme-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}

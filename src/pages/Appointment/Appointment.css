@@ -1,0 +1,122 @@
+/* 🌈 BACKGROUND */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* 📦 MAIN CONTAINER */
+.appointment-container {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🏷️ TITLE */
+.appointment-container h2 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* 🔥 TYPE SELECTION */
+.type-box {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* 🔳 TYPE CARD */
+.type-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white;
+}
+
+/* TEXT */
+.type-card h3 {
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.type-card p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* ✨ HOVER */
+.type-card:hover {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  transform: translateY(-5px);
+}
+
+/* 📄 FORM CARD */
+.appointment-card-box {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 🧾 INPUTS */
+.appointment-card-box input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.9);
+  font-size: 14px;
+}
+
+/* 🔘 BUTTON */
+.appointment-card-box button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.appointment-card-box button:hover {
+  transform: scale(1.05);
+}
+
+/* 📋 LIST GRID */
+.appointment-list {
+  margin-top: 40px;
+  width: 90%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .type-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .appointment-card-box {
+    width: 90%;
+  }
+}

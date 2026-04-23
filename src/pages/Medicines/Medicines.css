@@ -1,0 +1,66 @@
+.medicine-page {
+  padding: 20px;
+}
+
+.medicine-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.filter-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.search {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.filter-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.dropdown {
+  width: 200px;
+  padding: 10px;
+  margin: 10px 0 15px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.medicine-page {
+  padding: 20px;
+}
+
+.search {
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.dropdown {
+  padding: 10px;
+  margin-right: 10px;
+}
+
+.filter-box {
+  margin-left: 10px;
+}
+
+.medicine-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
